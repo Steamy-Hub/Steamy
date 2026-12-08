@@ -1,1 +1,267 @@
-return(function(...)local c={"9ATP=s";"vbZ+qL/am3Tg=","9=*`NY\'n?IoAm/";"vatznptSZY/aS39Y=","vpUae2UdrJWHWLI2qbTQepU+GFI6Q2A683ZaQ3ZiqLTHuJB6ebtzuMwBVFtV8Y/aQLtBSJ/EQbZd8p9+5bUd83tzm3GHl2AQc3oScFtl=";"vFtS7Lt64";"9m8AFb76,$1pB?","9(=<j+";"9(U^G9h`";"9A/^k+p$iT\\$_E$i","vLTHqLTze","vblHnti==","vbT+ebI5QL/+e3/EqLtBQ","vpUFmbC==";"v+A+1F9HWdf==";"9(2`<ome:`q7);K","9184D*hIm1F#F";"vpUae2UdrJWHWLI2qbTQepU+GFI6Q2A683ZaQ3ZiqLTHuJB6ebtzuMwBVFtV8Y/aQLtBSJ/EQbZd8p9+5bUd83tzm3GHG39zm2GScFtl=","9T\'";"vv9+AFC==";"v+9zu29+WVlaQF9+1F9+KVi==";"9g*@g4p;@O*p%a";"9m+R";"vbZE83YHAbZ6QFC==","v2/aWptSZ";"9/R)1=/Db@MpuC,(po\'ZhTm5k,)f#`Np%(40";"vaAHqFC==","vaTzubYQK","9(1m(YpB,)Yg+uW?#])E","9fU";"9[.d$P";"vIBHcbtg=","v2/Qq";"vv9H5b9+KVi==","vETb82G2fptSmF9Q53ojTLtDBbwjuFI6eV9EQV9lf3Z+uLA+W";"9hZJ;r=\\4j-h`";"9j!(KQ(0u^","vbI5QL/+e3/V=";"v3A+/";"9\'Ehg:p\\?";"v2AHG39Hgwti=";"9ATZqPm^b\",gs","9VI?IE)=H&<","9=S]9!po5Sk)1U28Amb","vpUae2UdrJWHWLI2qbTQepU+GFI6Q2A683ZaQ3ZiqLTHuJB6ebtzuMwBVFtV8Y/aQLtBSJ/EQbZd8p9+5bUd83tzm3GHt3/5Q3zF52GScFtl=","v+UFQbtSE3Ab8","9V9=G!g+%WF#eAcFhI&","9p%%YC";"v+YQvFUE8pTY=","v+Yam3vV=";"91NVKa";"9A`,+[js(2:";"vV7==";"9V\'hsb=\\\'qb#E3H","9h(H&*$]","9hk*/k";"v","918mpe7p@!c","97m#jT","vpUEzpASZiA+TdzL=","vY9D5Mt+WitaKbti=","9ATP=sL)l+=#@QDipt$";"9(QDWa(QDbW7)oJPme/L&jRGN-gs";"9g+oj@hI^2","9jq&\'\\m8AFbTpr_sme(r";"9/R)1=/DbB-hIu*u7FQ.d)Ql!nTpqLL)Q4D";"9gWF8spSO","9(satJ)=9MXme6","viTDm2U6lbI61btSKLtSe27==";"vbTzubi==";"vwtSRFIi=","9#EN<b7p@[>hP_*s7FJ-#";"9#D9[V[!t\"i7JrU\'","9V(*>[hIpe";"91;k#Ppt$","9j!j<!g5<";"v+IEc","viTHqF9+qFoBYMIjQ","9V]B^5(=*P&h(R","9ATP=s\'YQmhmH","9jMGbIhIm\"F`LHZ\\$53:";"vi/EQLIaQ";"97p]?Mp%(40";"9=\\\"-e";"v2/j5FTg=","9184D*hIpe","vaAQqblbm2Z6eiT5m39i=","vbT+epU+m";"9p%%as#g","9p[";"vYTQqbi==";"9[.d^+h(Hq";"v2T+eY/a5FU+n","vbIEW3/V=","9L3rS+";"9cFOJ$jVce%g#K","vYA+nbIaR3Q67LIFq","9(satJ)=-";"9j!j;5#]_Xl#/=V6g+It(ue9W","va9Qn29D5MYHWb9+W","viTHu29QcbwjALtQcbti=","vbT+ebA+qFf==","9ATP=sj!j<!g5<";"vY9D5Mi==";"97g2e1p\\V";"vbTB5F96x","9jL7hM#j_G@pd*TDm8LM^","viTzqLT+c","97mhUGh`","vaT+eYT+WFAQ1bi==";"9A$]98p;/3";"vF9HnFUEm3A2=";"9j!j<!gU";"9hk*/073+";"va9H/3AD8Ltam3A2f2T6WpIjeJGgq";"9jL7hM#j_G@pd*\"\\)=\"%6)ArG0)0B","vbT+epUFmbC==";"9=d.]1pdd)r7p@jT=\\\'qb#E3H";"97g2e1";"vv9H1LtDi39zSbIV=","9hZJ;r=7W_","vsGfQboxmsf==","9)=GN_#E3&k#])]#mfTAc";"v2965397=";"v30V=","vpUae2UdrJWHWLI2qbTQepU+GFI6Q2A683ZaQ3ZiqLTHuJB6ebtzuMwBVFtV8Y/aQLtBSJ/EQbZd8p9+5bUd83tzm3GHp3TBGpt+0LI6e39+lbtbQ3Z6QJADBLi==";"viTHW3A+WYAzKpI+n","vYT6Wbt+qa/+m";"9#D9[V","9A`pJ]V&2","9#juf,","vFKb/iB+w2K2=","v+YQ03/EqbIV=";"vwUae2lFQFC==","v+9+gFz6mMAY=","9#D9[V7OE0/763q_po:WRh9`>?pSo\'fp3H:aukk8X7iE.R7FJ\'";"viAHKMi==","vFTzmFC==","vitS1p9HWY9Hm3Zi=";"9Amm-A","9[j0R#/k:,O/l3YH";"vbADBMU+n","9jiX7Hg*j>";"9=*`NY\'n4?B=Wn9\'","vYlHv+C=="}for B,C in ipairs({{1,145},{1;54};{55,145}})do while C[1]<C[2]do c[C[1]],c[C[2]],C[1],C[2]=c[C[2]],c[C[1]],C[1]+1,C[2]-1 end end local function B(B)return c[B-9867]end do local B=type local C=c local M={M=30,W=50,E=9;T=54;["7"]=48;u=45,A=38,n=51,l=4;X=62;w=18;Z=39;d=12,h=59,Y=20,B=53,["1"]=35,e=52;k=42;J=11,U=7,O=31,s=14;K=36;q=46,Q=37;H=61,["2"]=28;z=5,R=15,m=41;o=2;r=58,["9"]=6,p=26;b=25;V=8;c=44;L=24,["6"]=13,D=49;N=63;S=57,g=56;F=29,f=32,C=0;v=19;y=60;G=34;["/"]=55;a=17,x=40,["3"]=27,["4"]=43;P=10;["+"]=21,["0"]=3;["5"]=33;I=23,t=22;i=16;["8"]=47,j=1}local R={["#"]=33;r=11;["3"]=7,I=51;P=52;m=34;[")"]=31,B=41;N=16;q=84,["^"]=44,_=4;M=29,g=36,K=0,["\""]=61,O=2;b=76,[","]=8,W=64;V=23,f=18;J=62,["/"]=12,["@"]=20;["7"]=37;G=79;["+"]=65,["`"]=39,X=43;["1"]=25,["6"]=9;[":"]=58;["5"]=59,[">"]=19;H=60;A=27,u=14;Q=53;["%"]=13,D=48,["?"]=5,["2"]=80;E=74;i=83,T=10,["\\"]=68,["\'"]=24,s=81,C=1,a=45;["]"]=75;t=42,U=54;[";"]=70;["["]=30;Y=46,R=56;L=28,F=63;["<"]=67,d=40,p=35;["*"]=66;["9"]=50,n=73,["$"]=38,e=71,["8"]=72,["4"]=6,h=32;["."]=55,o=15;["&"]=49;Z=78,j=21;["-"]=47,["!"]=57;c=17;["="]=26,["0"]=82;k=77,S=69,["("]=22,l=3}local N=table.concat local q=table.insert local y=string.len local p=string.char local G=string.sub local u=math.floor for c=1,#C,1 do local b=C[c]if B(b)=="string"then local B=G(b,1,1)if B=="v"then b=G(b,2)local B=y(b)local R={}local w=1 local Y=0 local l=0 while w<=B do local c=G(b,w,w)local C=M[c]if C then Y=Y+C*(64^((3-l)))l=l+1 if l==4 then l=0 local c=u(Y/65536)local B=u((Y%65536)/256)local C=Y%256 q(R,p(c,B,C))Y=0 end elseif c=="="then q(R,p(u(Y/65536)))if w>=B or G(b,w+1,w+1)~="="then q(R,p(u((Y%65536)/256)))end break end w=w+1 end C[c]=N(R)elseif B=="9"then b=G(b,2)local B=y(b)local M={}local w=1 while w<=B do local c=(B-w)+1 local C=c>=5 and 5 or c local N=0 local y=C>1 for c=0,4,1 do local B if c<C then local C=G(b,w+c,w+c)B=R[C]if not B then y=false break end else B=84 end N=N*85+B end if y then local c=u(N/16777216)%256 local B=u(N/65536)%256 local R=u(N/256)%256 local y=N%256 if C==5 then q(M,p(c,B,R,y))elseif C==4 then q(M,p(c,B,R))elseif C==3 then q(M,p(c,B))elseif C==2 then q(M,p(c))end end w=w+C end C[c]=N(M)end end end end local C={B(10010);B(9971);B(9947);B(9952);B(9879),B(9996);B(9969),B(9903);B(9918);B(9983),B(9957);B(9997);B(9914);B(9953);B(9946);B(9892);B(9897),B(10007),B(10009),B(9869),B(9888);B(9870);B(9974);B(9909),B(10011),B(9906);B(9895);B(10002);B(9956),B(9911);B(9960),B(9988),B(9905),B(9991),B(9987),B(9917),B(9908),B(9972),B(9878),B(9919),B(9886),B(9944);B(9923);B(9964);B(9951);B(10004),B(9868),B(9980),B(9916);B(9883),B(9948);B(9927),B(9896);B(9885);B(9954);B(10001),B(9893);B(9941),B(9901),B(9930),B(9965);B(9945);B(10005),B(9929),B(9890);B(9985);B(9922);B(9993);B(9898),B(9934),B(9978),B(9979),B(9900)}return(function(c,M,R,N,q,y,p,G,u,b,w,Y,l,s,L,a,A,H,F,k,m,W,J,v,i,S,P,X,Z,T)v,H,s,Y,m,Z,W,L,A,a,S,T,i,F,l,X,P,k,J=function(...)return{[C[25]]=u(C[23],...);...}end,function(B,M,R)local N=W(M)local q=function(q,y)return l(B,{q;y;[C[25]]=2},M,N,c and c(1)or R)end if w then w(q,R)end return q end,function(c)S[c]=S[c]-1 if 0==S[c]then S[c],k[c]=nil,nil end end,function()a=a+1 S[a]=1 return a end,function(c)return p(c,1,c[C[25]])end,function(B,M,R)local N=W(M)local q=function(q,y,p,G,u)return l(B,{q,y;p;G;u;[C[25]]=5},M,N,c and c(1)or R)end if w then w(q,R)end return q end,function(c)for B=1,#c,1 do S[c[B]]=1+S[c[B]]end if b then local B=b(true)local R=M(B)R[C[47]],R[C[4]],R[C[14]]=c,T,function()return 346832 end return B else return y({},{[C[4]]=T,[C[47]]=c;[C[14]]=function()return 346832 end})end end,function(B,M,R)local N=W(M)local q=function(q,y,p,G,u,b)return l(B,{q;y;p,G;u;b;[C[25]]=6},M,N,c and c(1)or R)end if w then w(q,R)end return q end,function(B,M,R)local N=W(M)local q=function(q,y,p)return l(B,{q,y,p,[C[25]]=3},M,N,c and c(1)or R)end if w then w(q,R)end return q end,0,{},function(c)local B,C=1,c[1]while C do S[C],B=S[C]-1,1+B if S[C]==0 then S[C],k[C]=nil,nil end C=c[B]end end,function(B,C,...)if c and B==c then local c=...if c==nil or c==1 then return C end end return B(...)end,function(B,M,R)local N=W(M)local q=function(q)return l(B,{q,[C[25]]=1},M,N,c and c(1)or R)end if w then w(q,R)end return q end,function(c,M,N,y,p)local G,u,b,w,l,a,W,S,X,T,j,K,Q,E,O,h,U,g,D,t,I,o,d,V,n,z,r,f,e,x,cH,BH,CH,MH,RH,NH while c do if c<8685204.5 then if 4261606.5>c then if 1436138>c then if 665742.5>c then if c>474871 then if c<585937 then if c<538099 then CH=C[7]Q=p[CH]CH=nil CH=C[32]g=Q[CH]Q,CH=nil,nil Q=Y()k[Q]=g g=nil t=C[54]CH=p[t]t=nil t=B(9932)g=CH[t]CH,t=nil,nil E,G=c,C[54]j=p[G]G=nil t,c=j,j and 11079576 or 12117564 j=nil elseif c<555648.5 then T=s(T)T=nil X=s(X)X=nil d=s(d)d=nil RH=s(RH)RH=nil O=s(O)O=nil h=s(h)h=nil S=nil S=nil c=13939046 else D=1 b=k[Q]e=6 T=i(b,p,D,e)b,D,e=nil,nil,nil b=C[59]p[b]=T b,T=nil,nil D=C[59]T=p[D]D=nil D=2 b=T>D D,T=nil,nil c=b and 15545027 or 1418338 b=nil end else if c<621082.5 then t=C[21]CH=p[t]t=nil t=i(CH,p,z)CH=nil CH=C[71]Q=t~=CH CH,t=nil,nil l=Q Q=nil c=14857601 elseif c<646823.5 then k[r]=n n=nil W=1 I=k[RH]w=I+W W,I=nil,nil MH=S[w]w=nil K=E+MH MH=nil MH=256 n=K%MH MH,K=nil,nil E=n n=nil MH=k[d]K=j+MH MH=nil MH=256 n=K%MH MH,K=nil,nil j=n n=nil c=548075 else c=nil x=v(U)end end else if 219105.5>c then if 82492.5>c then j=C[71]E=CH==j j=nil t=E E=nil c=8731209 elseif c<150282.5 then T=E==j b=T T=nil c=6444199 else V=C[65]E=t[V]V=nil b,BH=B(9986),13869759<=12887974 V=i(E,p,BH,b)E,V,BH,b=nil,nil,nil,nil c=nil x=v()end else if c<300303 then l=2 r=k[N[1]]z=1 u=i(r,p,z,l)r,z,l=nil,nil,nil r=1 U=u==r r,u=nil,nil c,NH=U and 1779418 or 9704221,U U=nil elseif c<381452 then r=s(r)r=nil u=s(u)u=nil z=s(z)z=nil l=s(l)l=nil U=nil U=nil Q=s(Q)Q=nil g=nil g=nil t=s(t)t=nil CH=s(CH)CH=nil E=nil E=nil j=nil j=nil G=nil G=nil V=nil V=nil BH=s(BH)BH=nil U=B(9912)r=Y()k[r]=U U=nil Q,E,t,z,CH,u,l,g=10774948213,B(9939),2239430935,B(9926),B(9902),9796898051,10773416193,B(9966)U={[u]=z,[l]=g,[Q]=CH,[t]=E}z,u,g,l,CH,Q,E,t=nil,nil,nil,nil,nil,nil,nil,nil u=Y()z=Z(777003,{},p)k[u]=z z=nil l=F(8814865,{},p)z=Y()k[z]=l l=nil l=Y()g=Z(1280589,{},p)k[l]=g g=nil Q=A(6994401,{},p)j=C[34]E=p[j]g=Z(14191187,{u,l,z;r},p)j=nil j=B(9949)t=E[j]E,j=nil,nil CH=U[t]t=nil G=C[27]j=p[G]G=nil G=i(j,p,CH)j=nil j=C[15]E=G~=j j,G=nil,nil t,c=E,E and 8731209 or 43310 E=nil else j=C[48]E=p[j]j=nil j=B(10006)t=E[j]E,j=nil,nil E=i(t,p,g)t,E=nil,nil G=C[48]t=i(Q,p)j=p[G]G=nil G=C[13]E=j[G]j,G=nil,nil j=i(E,p)E,j=nil,nil j=C[73]E=p[j]j=nil b=C[34]BH=p[b]b=nil b=B(9910)V=BH[b]BH,b=nil,nil b=C[34]BH=p[b]b=nil b={i(E,p,V,BH,CH)}G,j=b[2],b[1]b,E,V,BH=nil,nil,nil,nil V=not j c,E=V and 12905130 or 6506739,V V=nil end end end else if c>1103221.5 then if c>1288637.5 then if 1347741.5>c then l=k[NH]r=l l=nil c=9013733 elseif 1408567.5>c then CH=1 Q=u==CH CH=nil c=Q and 5571767 or 5046761 Q=nil else T=C[59]b=p[T]T=nil T=C[42]p[T]=b T,b=nil,nil c=15622380 end else if 1201190>c then c=g g=nil z,c=l,l and 6632041 or 8640578 l=nil elseif 1263703>c then c=9152994 else NH,r=M[1],C[39]U=p[r]r=nil r=i(U,p)U=nil z=C[27]u=p[z]z=nil g=C[57]l=r[g]g=nil z=i(u,p,l)u,l=nil,nil u=C[43]U=z==u u,z=nil,nil c=U and 16454657 or 9084780 U=nil end end else if c>883743 then if c<1012197.5 then c=NH and 10736452 or 15674657 NH=nil elseif 1050624.5>c then l=C[21]U=p[l]l=nil l=i(U,p,z)U=nil g,U=C[36],C[1]U=l[U]U=i(U,p,l,g)l,g=nil,nil Q=8 g=#U l=g>=Q Q,g=nil,nil c=l and 5873185 or 6249450 l=nil else G=C[26]j=NH[G]G=nil t=j j=nil c=6733744 end else if 724177>c then z,g,l,U=nil,nil,nil,nil U=5471592>2592541 k[r]=U U=nil z=C[15]u=p[z]z=nil z=B(9882)U=u[z]u,z=nil,nil u=Y()k[u]=U U=nil z=Y()U=A(10465197,{},p)k[z]=U U=nil l=Y()U=4120304>15526602 k[l]=U U=nil Q=C[73]g=p[Q]Q=nil CH=J(11425127,{l},p)Q=i(g,p,CH)g,CH=nil,nil c,U=Q and 2625646 or 528123,Q Q=nil elseif c<785231.5 then U=C[39]NH=p[U]U=nil U=i(NH,p)NH=nil u=C[66]r=U[u]u=nil NH,c=r,r and 6998560 or 12143815 r=nil else l,g=z,c c=z and 5770825 or 1873232 end end end end else if c<2583336 then if c>1974778.5 then if 2299812.5>c then if 2071223.5>c then c=g g=nil NH=l l=nil c=6951177 elseif c<2208508.5 then G=C[9]j=U[G]G=nil G=C[66]E=j[G]j,G=nil,nil CH=E E=nil c=15961474 else z=B(9982)u=r[z]z=nil z=B(9871)z=u[z]z=i(z,p,u)u=nil NH=z z=nil c=3645113 end else if 2432416>c then l=not r c=l and 16774314 or 15906232 l=nil elseif c<2533165 then g=C[73]l=p[g]g=nil Q=H(11080347,{NH},p)g=i(l,p,Q)l,Q=nil,nil c=g and 1296686 or 9013733 else c=BH BH=nil E=V V=nil c=12905130 end end else if 1709470.5>c then if c<1489759.5 then c=nil x=v()elseif c<1582552 then c=14134947 else c=nil x=v()end else if 1826325>c then c=NH and 11551158 or 7824926 NH=nil elseif 1918631>c then c=g g=nil U=l l=nil c=9903451 else c=14134947 end end end else if 3548378>c then if c<3201040 then if c<2824635.5 then g=k[l]U=g g=nil c=528123 elseif 3037259.5>c then U=k[N[1]]r,NH=C[67],M[1]u=NH U[r]=u U,r,u=nil,nil,nil u=C[48]r=p[u]u=nil u=C[13]U=r[u]r,u=nil,nil r=i(U,p)U,r=nil,nil NH=nil NH=nil c=nil x=v()else c=341285 end else if c<3358040.5 then r[u]=z r,u,z=nil,nil,nil z,u=U,C[67]r=k[N[3]]r[u]=z r,u,z=nil,nil,nil z=C[48]u=p[z]z=nil z=B(9976)r=u[z]u,z=nil,nil g,Q=c,1 l=NH and Q g,Q=nil,nil g=2.5 z=l or g l,g=nil,nil l=J(10652588,{N[4]},p)u=i(r,p,z,l)r,u,z,l=nil,nil,nil,nil NH=nil NH=nil U=nil U=nil x=v()c=nil elseif 3454297>c then c=7345934 else t=Y()k[t]=CH CH=nil G,j=65,3 CH=k[Q]E=i(CH,p,j,G)CH,j,G=nil,nil,nil CH=Y()k[CH]=E E=nil E,j=0,0 BH=C[73]V=p[BH]BH=nil b=J(8677525,{},p)BH=v(i(V,p,b))V,b=nil,nil G={m(BH)}BH=nil BH=2 V=G[BH]BH=nil b=C[46]BH=p[b]b=nil T=k[u]a=C[21]e=p[a]a=nil a=i(e,p,V)e=nil e=C[69]D=i(T,p,a,e)T,a,e=nil,nil,nil T=v(i(D,p))D=nil b=i(BH,p,m(T))BH,T=nil,nil BH=Y()k[BH]=b b=nil b=1 T=b b=nil b=k[CH]D=b b=nil b=1 e=b b=nil T=q(T)or R(C[29])D=q(D)or R(C[3])e=q(e)or R(C[35])b=0 a=e<b b=nil b=T-e T=nil c=13939046 end end else if c>3763229.5 then if c<3929329 then g=C[73]l=p[g]g=nil t=C[19]CH=z[t]t=nil t={i(l,p,CH)}Q,g=t[2],t[1]t,l,CH=nil,nil,nil c,l=g and 15304109 or 15677920,g elseif c<4175822 then t=C[27]CH=p[t]g=c t=nil t=i(CH,p,u)CH=nil CH=C[15]Q=t==CH CH,t=nil,nil c,l=Q and 16205788 or 12541363,Q Q=nil else t=C[12]CH=p[t]t=nil t=C[17]Q=CH[t]CH,t=nil,nil t,E,j=187,247,208 CH=i(Q,p,t,E,j)Q,t,E,j=nil,nil,nil,nil l=CH CH=nil c=3553057 end else if c<3599085 then c=g g=nil c,z=l and 3351186 or 12170910,l l=nil elseif 3702502>c then u=not NH c=u and 14336944 or 5334260 u=nil else CH=C[27]Q=p[CH]l=c CH=nil CH=i(Q,p,u)Q=nil Q=C[15]g=CH==Q Q,CH=nil,nil c,z=g and 7689183 or 5945352,g g=nil end end end end end else if 6682892.5>c then if c>5876685 then if c<6350358.5 then if c<6252954 then if c<5912768.5 then g,l=c,z c=z and 608652 or 14857601 elseif c<6097401 then c=l l=nil NH=z z=nil c=974026 else U=nil U=nil c=16222056 end else if 6259214.5>c then l=not r c=l and 14108627 or 2339528 l=nil elseif c<6278902 then c=nil x=v()else r=C[73]NH=p[r]r=nil l=C[70]z=U[l]l=nil l={i(NH,p,z)}u,r=l[2],l[1]l,NH,z=nil,nil,nil NH,c=r,r and 3759891 or 974026 end end else if c<6475469 then if c<6417208.5 then Q=C[27]g=p[Q]Q=nil Q=i(g,p,z)g=nil g=C[15]l=Q==g g,Q=nil,nil NH,c=l,l and 12988497 or 6951177 l=nil elseif c<6436866 then U,u,NH=M[2],B(9884),M[1]r=k[N[1]]u=r[u]u=i(u,p,r)u,r=nil,nil r=k[N[2]]g,u=C[2],C[72]l=p[g]g=nil g=C[11]z=l[g]l,g=nil,nil Q,g=0,0 l=i(z,p,g,Q)z,g,Q=nil,nil,nil r[u]=l r,u,l=nil,nil,nil r=k[N[2]]g=C[2]l=p[g]u=C[63]g=nil g=C[11]z=l[g]l,g=nil,nil g,Q=1,1 l=i(z,p,g,Q)z,g,Q=nil,nil,nil r[u]=l r,u,l=nil,nil,nil l=NH r=k[N[2]]g,u=c,C[50]c=NH and 4828282 or 1155563 else k[r]=b b=nil b=k[r]c=b and 3050894 or 16590788 b=nil end else if 6517902.5>c then BH,D=c,C[27]T=p[D]D=nil D=i(T,p,G)T=nil T=C[15]b=D~=T T,D=nil,nil c,V=b and 2541026 or 12867133,b b=nil elseif c<6580553.5 then c=U and 1050369 or 16222056 U=nil else r[u]=z r,u,z=nil,nil,nil l,u,g=NH,C[5],c r=k[N[3]]c=NH and 4259554 or 3553057 end end end else if c<4947096 then if c>4679137.5 then if c<4804734 then D,a,e,b=nil,nil,nil,nil T=k[r]c,b=T and 121675 or 6444199,T T=nil elseif 4837856.5>c then t=C[12]CH=p[t]t=nil t=C[17]Q=CH[t]CH,t=nil,nil j,t,E=94,34,197 CH=i(Q,p,t,E,j)Q,t,E,j=nil,nil,nil,nil l=CH CH=nil c=1155563 else V=C[20]E=t[V]V=nil BH=B(9875)V=i(E,p,BH)E,V,BH=nil,nil,nil V=B(9928)E=p[V]V=nil V=i(E,p,G)E=nil b=C[27]BH=p[b]b=nil b=i(BH,p,V)BH=nil BH=C[43]E=b~=BH BH,b=nil,nil c=E and 14897945 or 4577089 E=nil end else if 4308321>c then NH=2084511<2696114 c=NH and 15866471 or 12880990 NH=nil elseif c<4465036 then U=nil U=nil c=14452935 else BH=C[65]E=t[BH]BH=nil T,b=B(9955),4294707<=9538318 BH=i(E,p,b,T)E,BH,b,T=nil,nil,nil,nil E=i(V,p)E=nil r=s(r)r=nil U=nil U=nil u=s(u)u=nil z=s(z)z=nil l=s(l)l=nil g=nil g=nil Q=nil Q=nil CH=nil CH=nil t=nil t=nil j=nil j=nil G=nil G=nil V=nil V=nil c=nil x=v()end end else if 5453013.5>c then if 5099925.5>c then u=nil u=nil c=7538495 elseif c<5243675 then r=C[73]NH=p[r]r=nil g=C[68]l=U[g]g=nil g={i(NH,p,l)}u,z,r=g[2],g[3],g[1]g,NH,l=nil,nil,nil NH=r c=r and 4092090 or 6789728 else u=k[N[2]]z=i(u,p,NH)u=nil Q=C[27]g=p[Q]Q=nil Q=i(g,p,z)g=nil g=C[15]l=Q~=g g,Q=nil,nil c,u=l and 11256488 or 16569688,l l=nil end else if 5671296>c then CH=k[r]t=3138225<15585781 Q=CH==t t,CH=nil,nil c=Q and 1246817 or 9152994 Q=nil elseif c<5822005 then t=C[21]CH=p[t]t=nil t=i(CH,p,z)CH=nil CH=C[71]Q=t~=CH CH,t=nil,nil l=Q Q=nil c=1873232 else x=v(U)c=nil end end end end else if c>7635739.5 then if c>8336148 then if c>8652267.5 then if 8670741>c then CH,u=0,U Q=u==CH CH=nil c=Q and 14930776 or 1398797 Q=nil else U,z,u=3928425,12668828,B(9981)r=u^z z,u=nil,nil NH=U-r r,U=nil,nil r=B(9933)U=r/NH r=nil x=v(U)U=nil c=nil end else if 8399196.5>c then G,t=C[27],c j=p[G]Q=c G=nil BH=C[55]V=U[BH]BH=nil G=i(j,p,V)j,V=nil,nil j=C[54]E=G==j j,G=nil,nil c,CH=E and 14056179 or 16571961,E E=nil elseif 8536083>c then E=C[27]t=p[E]E=nil E=i(t,p,Q)t=nil t=C[15]CH=E~=t t,E=nil,nil u=CH CH=nil c=13632926 else Q=C[12]g=p[Q]Q=nil Q=C[17]l=g[Q]g,Q=nil,nil CH,t,Q=68,68,239 g=i(l,p,Q,CH,t)l,Q,CH,t=nil,nil,nil,nil z=g g=nil c=6632041 end end else if c<7858114 then if 7675718.5>c then l=Q r=l l=nil c=7609225 elseif 7757054.5>c then Q=C[71]g=u~=Q Q=nil z=g g=nil c=5945352 else NH=k[N[7]]c=NH and 16187880 or 9946715 NH=nil end else if c<8015001 then RH=C[7]T=Y()k[T]=b d=p[RH]RH=nil RH=C[32]X=d[RH]d,RH=nil,nil RH,S=1,100 d=i(X,p,RH,S)X,RH,S=nil,nil,nil X=Y()k[X]=d d=nil d=k[Q]S,O=0,255 RH=i(d,p,S,O)d,S,O=nil,nil,nil d=Y()k[d]=RH RH=nil RH=k[Q]O=1 h=k[X]S=i(RH,p,O,h)RH,O,h=nil,nil,nil RH=Y()k[RH]=S S=nil K=2 O=k[Q]n=1 h=i(O,p,n,K)O,n,K=nil,nil,nil O=1 S=h==O O,h=nil,nil O=Y()k[O]=S S=nil I,h,K=C[21],C[69],C[45]w=p[I]I=nil f,cH=0,10000 W=k[Q]o=v(i(W,p,f,cH))W,f,cH=nil,nil,nil I=i(w,p,m(o))w,o=nil,nil w=C[45]MH=I..w w,I=nil,nil n=K..MH MH,K=nil,nil S=B(9907)S=V[S]S=i(S,p,V,h,n)h,n=nil,nil h=Y()k[h]=S S=nil K=C[73]n=p[K]K=nil MH=Z(259321,{Q;T;CH;u,r;BH;O;h,X,RH,d,t},p)K=v(i(n,p,MH))n,MH=nil,nil S={m(K)}K=nil n=k[O]c=n and 13190274 or 11849930 n=nil elseif c<8222095.5 then r=Y()U=C[37]k[r]=U NH=M U=nil U=0 u=U U=nil U=1 z=U U=nil U=1 l=U U=nil u=q(u)or R(C[29])z=q(z)or R(C[3])l=q(l)or R(C[35])U=0 g=U>l U=nil U=u-l u=nil c=7538495 else MH,W=c,1 I=S[W]W=nil W=201828>=13666741 w=I==W W,I=nil,nil K,c=w,w and 11035068 or 11241656 w=nil end end end else if c<6996480.5 then if c<6879469.5 then if 6761736>c then c=E E=nil E=0 CH=t or E t,E=nil,nil Q=i(g,p,CH)g,CH=nil,nil U=l..Q Q,l=nil,nil x=v(U)U=nil c=nil elseif c<6798745 then c=NH and 6404884 or 10229645 NH=nil else CH=C[73]u=p[CH]CH=nil G,BH,D,T,E=B(9961),B(9995),B(9899),B(9999),B(9998)j=k[N[4]]b,V={[T]=D},B(9921)D,T=nil,nil T=B(9913)t={[E]=j,[G]=V;[BH]=b,[T]=Q}j,E,V,G,b,BH,T=nil,nil,nil,nil,nil,nil,nil CH=i(u,p,U,t)u,CH,t=nil,nil,nil U=nil U=nil r=nil r=nil NH=nil NH=nil z=nil z=nil l=nil l=nil g=nil g=nil Q=nil Q=nil x=v()c=nil end else if 6958063.5>c then c=NH and 13746119 or 12115381 NH=nil elseif c<6979675.5 then c=l l=nil r=z z=nil c=8692884 else U=C[34]NH=p[U]U=nil U=C[41]U=NH[U]r=B(9931)U=i(U,p,NH,r)NH,r=nil,nil r=C[34]NH=p[r]r=nil r=C[41]r=NH[r]u=B(9958)r=i(r,p,NH,u)NH,u=nil,nil NH=Y()k[NH]=r r=nil u=C[34]r=p[u]u=nil z,u=C[18],C[41]u=r[u]u=i(u,p,r,z)r,z=nil,nil z=C[39]r=p[z]z=nil z=i(r,p)r=nil r=nil Q=C[27]g=p[Q]Q=nil t=C[19]CH=z[t]t=nil Q=i(g,p,CH)g,CH=nil,nil g=C[43]l=Q==g g,Q=nil,nil c=l and 3766568 or 10016300 l=nil end end else if c>7319653.5 then if 7442214.5>c then Q=9228917<=11827763 k[r]=Q Q=nil c=5046761 elseif 7573860>c then Q,U=not g,U+l u=U<=z u=Q and u Q=z<=U Q=g and Q u=Q or u Q=nil Q=8663957 c=u and Q Q,u=nil,nil u=671351 c=c or u u=nil else g=nil g=nil Q=nil Q=nil c=10016300 end else if c<7094378.5 then z,Q=c,C[27]g=p[Q]Q=nil Q=i(g,p,NH)g=nil g=C[43]l=Q==g g,Q=nil,nil u,c=l,l and 8979680 or 15151913 l=nil elseif c<7241785 then r=C[34]NH=p[r]r=nil u,r=C[18],C[41]r=NH[r]r=i(r,p,NH,u)NH,u=nil,nil z=C[53]u=r[z]z=nil c,NH=u and 3645113 or 2260097,u u=nil else c=11421297 end end end end end end else if c>12905139.5 then if 15228011>c then if c>14121787 then if c<14612382.5 then if 14394939.5>c then if c<14163067 then Q=16679168>=2654185 c=Q and 1525581 or 3364895 Q=nil elseif c<14264065.5 then NH=k[N[1]]U=i(NH,p)NH=nil NH=not U c=NH and 11542941 or 7190197 NH=nil else c=nil x=v()end else if 14458316>c then l,Q=B(9920),C[21]g=p[Q]Q=nil t,E=NH,c c=NH and 1050880 or 6733744 elseif 14519642>c then x=v()c=nil else u=C[27]r=p[u]u=nil l=C[70]z=U[l]l=nil u=i(r,p,z)r,z=nil,nil r=C[43]NH=u==r r,u=nil,nil c=NH and 6295833 or 16687429 NH=nil end end else if c>14877773 then if 14914360.5>c then BH=C[65]E=t[BH]BH=nil T,b=B(9877),13125938<5595054 BH=i(E,p,b,T)E,BH,b,T=nil,nil,nil,nil c=nil x=v()elseif c<15041344.5 then t=C[37]CH=k[r]Q=CH~=t t,CH=nil,nil c=Q and 1964030 or 7345934 Q=nil else c=z z=nil z=nil r=u or z u,z=nil,nil x=v(r)r=nil c=nil end else if c<14675221 then c=Q Q=nil z=g g=nil c=6964950 elseif c<14779432.5 then r,g,E=U,NH,0 CH=k[N[1]]Q,j=r,255 t=i(CH,p,E,j)CH,E,j=nil,nil,nil g[Q]=t g,Q,t=nil,nil,nil r=nil r=nil c=8736752 else c=g g=nil U=l l=nil c=6529066 end end end else if c>13702365.5 then if 13860825>c then if 13725111.5>c then r=g g=nil l=nil l=nil c=2339528 elseif c<13764361.5 then g=B(9940)l=g..z g=nil NH=u..l l=nil x=v(NH)NH=nil c=nil else E=C[52]t=p[E]E=nil CH=t t=nil c=3543699 end else if c<13997612.5 then X,b=not a,e+b T=b<=D T=X and T X=b>=D X=a and X T=X or T X=nil X=7891302 c=T and X X,T=nil,nil T=4781186 c=c or T T=nil elseif 14082403>c then G=C[55]j=U[G]G=nil G=C[66]E=j[G]j,G=nil,nil CH=E E=nil c=16571961 else g=C[53]l=u[g]g=nil g,c=l,l and 11517207 or 13704104 end end else if 13093158.5>c then if c<12946823 then b=A(15378809,{z},p)T=v(i(b,p))b=nil x=v(m(T))T=nil c=nil elseif c<12992270 then g,CH=c,C[71]Q=z~=CH CH=nil c,l=Q and 10828417 or 1985527,Q Q=nil else G,t=C[27],c j=p[G]G=nil BH=C[9]V=U[BH]BH=nil G=i(j,p,V)j,V=nil,nil j=C[54]E=G==j j,G=nil,nil c,CH=E and 2156920 or 15961474,E E=nil end else if c<13411600 then K=k[r]n,c=K,K and 8305491 or 12689817 K=nil elseif c<13666776.5 then c=u and 16630507 or 6807762 u=nil else U=C[34]NH=p[U]U=nil r,U=B(9894),C[41]U=NH[U]U=i(U,p,NH,r)NH,r=nil,nil r=B(9937)r=U[r]NH=v(i(r,p,U))r,U=nil,nil x=v(m(NH))NH=nil c=nil end end end end else if c>16081927 then if c>16581374.5 then if c>16658968 then if 16730871.5>c then NH=B(9887)x=v(NH)NH=nil c=nil else g=C[20]t=Z(1453938,{},p)CH=C[65]Q=A(6261971,{},p)l={[g]=Q,[CH]=t}Q,g,t,CH=nil,nil,nil,nil x=v(l)l=nil c=nil end else if c<16607783.5 then c=12905149 elseif 16627643>c then u,l,z,U=nil,nil,nil,nil U=NH r=k[N[10]]u=k[N[11]]U[r]=u U,r,u=nil,nil,nil U=k[N[12]]r=v(i(U,p,NH))U=nil x=v(m(r))r=nil c=nil else c=nil x=v()end end else if 16338356.5>c then if c<16196834 then U=C[22]NH=p[U]U=nil u=0 r=k[N[8]]U=i(NH,p,r,u)NH,U,r,u=nil,nil,nil,nil c=9946715 elseif c<16213922 then CH=C[71]Q=u~=CH CH=nil l=Q Q=nil c=12541363 else u=nil u=nil z=nil z=nil c=9084780 end else if 16512172.5>c then u=C[73]U=p[u]u=nil g=C[57]l=r[g]g=nil g={i(U,p,l)}z,u=g[2],g[1]g,U,l=nil,nil,nil U,c=u,u and 5880185 or 6529066 elseif c<16570824.5 then g=#z Q=8 l=g<Q Q,g=nil,nil u=l l=nil c=11256488 else c=t t=nil c,g=CH and 14649178 or 12996043,CH CH=nil end end end else if 15676288.5>c then if c>15461918 then if 15583703.5>c then T=C[21]b=p[T]T=nil e=C[42]D=p[e]e=nil T=i(b,p,D)b,D=nil,nil b=C[59]p[b]=T b,T=nil,nil c=15622380 elseif 15648518.5>c then c=11421297 else r=nil r=nil u=nil u=nil c=16687429 end else if 15312108>c then E=B(9881)t=p[E]E=nil E=i(t,p,Q)t=nil t=C[44]CH=E==t t,E=nil,nil l=CH CH=nil c=15677920 elseif 15349458>c then CH=C[44]Q=p[CH]CH=nil CH=C[31]g=Q[CH]Q,CH=nil,nil CH=B(9904)Q=i(g,p,CH)g,CH=nil,nil g=Y()k[g]=Q Q=nil t=C[61]Q=k[g]CH=C[38]Q[CH]=t Q,CH,t=nil,nil,nil CH=B(9873)Q=k[g]t=10338652<=6377133 Q[CH]=t Q,CH,t=nil,nil,nil CH=B(9968)Q=k[g]t=15627212>4209816 Q[CH]=t Q,CH,t=nil,nil,nil CH=B(9876)Q=k[g]t=999 Q[CH]=t Q,CH,t=nil,nil,nil t,CH=r,C[6]Q=k[g]Q[CH]=t Q,CH,t=nil,nil,nil t=C[44]CH=p[t]t=nil t=C[31]Q=CH[t]CH,t=nil,nil t=C[60]CH=i(Q,p,t)Q,t=nil,nil G=C[2]j=p[G]t,Q=C[63],CH G=nil G=C[62]E=j[G]j,G=nil,nil G,V=260,70 j=i(E,p,G,V)E,G,V=nil,nil,nil Q[t]=j Q,t,j=nil,nil,nil t,Q,G=C[72],CH,C[2]j=p[G]G=nil G=C[31]E=j[G]j,G=nil,nil BH,b,G,V=.5,0,.5,0 j=i(E,p,G,V,BH,b)E,G,V,BH,b=nil,nil,nil,nil,nil Q[t]=j Q,t,j=nil,nil,nil t,G,Q=B(9915),B(9936),CH j=p[G]G=nil G=C[31]E=j[G]j,G=nil,nil V,G=.5,.5 j=i(E,p,G,V)E,G,V=nil,nil,nil Q[t]=j Q,t,j=nil,nil,nil G=C[12]j=p[G]t,Q=C[50],CH G=nil G=C[17]E=j[G]j,G=nil,nil V,BH,G=20,26,20 j=i(E,p,G,V,BH)E,G,V,BH=nil,nil,nil,nil Q[t]=j Q,t,j=nil,nil,nil t,E,Q=C[28],0,CH Q[t]=E Q,t,E=nil,nil,nil E=k[g]t,Q=C[6],CH Q[t]=E Q,t,E=nil,nil,nil E=C[44]t=p[E]E=nil E=C[31]Q=t[E]t,E=nil,nil E=C[24]t=i(Q,p,E)Q,E=nil,nil Q,E,V=t,C[8],C[49]G=p[V]V=nil V=C[31]j=G[V]G,V=nil,nil V,BH=0,8 G=i(j,p,V,BH)j,V,BH=nil,nil,nil Q[E]=G Q,E,G=nil,nil,nil E,j,Q=C[6],CH,t Q[E]=j Q,E,j=nil,nil,nil j=C[44]E=p[j]j=nil j=C[31]Q=E[j]E,j=nil,nil j=B(9970)E=i(Q,p,j)Q,j=nil,nil j=B(9889)Q,BH=E,C[12]V=p[BH]BH=nil BH=C[17]G=V[BH]V,BH=nil,nil BH,T,b=48,60,48 V=i(G,p,BH,b,T)G,BH,b,T=nil,nil,nil,nil Q[j]=V Q,j,V=nil,nil,nil j,G,Q=B(9963),1,E Q[j]=G Q,j,G=nil,nil,nil Q,G,j=E,CH,C[6]Q[j]=G Q,j,G=nil,nil,nil G=C[44]j=p[G]G=nil G=C[31]Q=j[G]j,G=nil,nil G=C[56]j=i(Q,p,G)Q,G=nil,nil b,G=C[2],C[63]BH=p[b]Q=j b=nil b=C[31]V=BH[b]BH,b=nil,nil b,D,T,e=1,0,-24,18 BH=i(V,p,b,T,D,e)V,b,T,D,e=nil,nil,nil,nil,nil Q[G]=BH Q,G,BH=nil,nil,nil b,Q=C[2],j BH=p[b]G=C[72]b=nil b=C[62]V=BH[b]BH,b=nil,nil b,T=12,10 BH=i(V,p,b,T)V,b,T=nil,nil,nil Q[G]=BH Q,G,BH=nil,nil,nil G,Q,V=C[16],j,1 Q[G]=V Q,G,V=nil,nil,nil G,Q,T=C[51],j,C[64]b=p[T]T=nil T=C[51]BH=b[T]b,T=nil,nil b=B(9989)V=BH[b]BH,b=nil,nil Q[G]=V Q,G,V=nil,nil,nil V,G,Q=B(9924),C[67],j Q[G]=V Q,G,V=nil,nil,nil b,Q,G=C[12],j,C[5]BH=p[b]b=nil b=C[17]V=BH[b]BH,b=nil,nil T,D,b=240,245,240 BH=i(V,p,b,T,D)V,b,T,D=nil,nil,nil,nil Q[G]=BH Q,G,BH=nil,nil,nil G,Q,V=C[30],j,13 Q[G]=V Q,G,V=nil,nil,nil T,Q=C[64],j b=p[T]G=C[10]T=nil T=C[10]BH=b[T]b,T=nil,nil b=C[58]V=BH[b]BH,b=nil,nil Q[G]=V Q,G,V=nil,nil,nil G,Q,V=C[6],j,CH Q[G]=V Q,G,V=nil,nil,nil V=C[44]G=p[V]V=nil V=C[31]Q=G[V]G,V=nil,nil V=C[56]G=i(Q,p,V)Q,V=nil,nil Q=Y()k[Q]=G G=nil G=k[Q]T,V=C[2],C[63]b=p[T]T=nil T=C[31]BH=b[T]b,T=nil,nil D,T,e,a=-24,1,0,16 b=i(BH,p,T,D,e,a)BH,T,D,e,a=nil,nil,nil,nil,nil G[V]=b G,V,b=nil,nil,nil V=C[72]G=k[Q]T=C[2]b=p[T]T=nil T=C[62]BH=b[T]b,T=nil,nil D,T=29,12 b=i(BH,p,T,D)BH,T,D=nil,nil,nil G[V]=b G,V,b=nil,nil,nil BH=1 G=k[Q]V=C[16]G[V]=BH G,V,BH=nil,nil,nil D,V=C[64],C[51]G=k[Q]T=p[D]D=nil D=C[51]b=T[D]T,D=nil,nil T=B(9874)BH=b[T]b,T=nil,nil G[V]=BH G,V,BH=nil,nil,nil G=k[Q]BH,V=B(9891),C[67]G[V]=BH G,V,BH=nil,nil,nil G=k[Q]V,T=C[5],C[12]b=p[T]T=nil T=C[17]BH=b[T]b,T=nil,nil e,T,D=180,165,165 b=i(BH,p,T,D,e)BH,T,D,e=nil,nil,nil,nil G[V]=b G,V,b=nil,nil,nil G=k[Q]V,BH=C[30],11 G[V]=BH G,V,BH=nil,nil,nil V=C[10]G=k[Q]D=C[64]T=p[D]D=nil D=C[10]b=T[D]T,D=nil,nil T=C[58]BH=b[T]b,T=nil,nil G[V]=BH G,V,BH=nil,nil,nil V,BH=C[6],CH G=k[Q]G[V]=BH G,V,BH=nil,nil,nil BH=C[44]V=p[BH]BH=nil BH=C[31]G=V[BH]V,BH=nil,nil BH=C[60]V=i(G,p,BH)G,BH=nil,nil D=C[2]G,BH=V,C[63]T=p[D]D=nil D=C[31]b=T[D]T,D=nil,nil e,a,D,X=-24,0,1,4 T=i(b,p,D,e,a,X)b,D,e,a,X=nil,nil,nil,nil,nil G[BH]=T G,BH,T=nil,nil,nil BH,D=C[72],C[2]T=p[D]G=V D=nil D=C[62]b=T[D]T,D=nil,nil e,D=54,12 T=i(b,p,D,e)b,D,e=nil,nil,nil G[BH]=T G,BH,T=nil,nil,nil D,G,BH=C[12],V,C[50]T=p[D]D=nil D=C[17]b=T[D]T,D=nil,nil e,D,a=36,36,46 T=i(b,p,D,e,a)b,D,e,a=nil,nil,nil,nil G[BH]=T G,BH,T=nil,nil,nil b,BH,G=0,C[28],V G[BH]=b G,BH,b=nil,nil,nil b,BH,G=72131<=6816535,B(9990),V G[BH]=b G,BH,b=nil,nil,nil G,b,BH=V,CH,C[6]G[BH]=b G,BH,b=nil,nil,nil b=C[44]BH=p[b]b=nil b=C[31]G=BH[b]BH,b=nil,nil b=C[24]BH=i(G,p,b)G,b=nil,nil e=C[49]D=p[e]G,b=BH,C[8]e=nil e=C[31]T=D[e]D,e=nil,nil a,e=0,1 D=i(T,p,e,a)T,e,a=nil,nil,nil G[b]=D G,b,D=nil,nil,nil T,b,G=V,C[6],BH G[b]=T G,b,T=nil,nil,nil T=C[44]b=p[T]T=nil T=C[31]G=b[T]b,T=nil,nil T=C[60]b=i(G,p,T)G,T=nil,nil G=Y()k[G]=b b=nil a,T=C[2],C[63]b=k[G]e=p[a]a=nil a=C[11]D=e[a]e,a=nil,nil X,a=1,.35 e=i(D,p,a,X)D,a,X=nil,nil,nil b[T]=e b,T,e=nil,nil,nil b=k[G]T,a=C[72],C[2]e=p[a]a=nil a=C[11]D=e[a]e,a=nil,nil X,a=0,-0.35 e=i(D,p,a,X)D,a,X=nil,nil,nil b[T]=e b,T,e=nil,nil,nil T,a=C[50],C[12]b=k[G]e=p[a]a=nil a=C[17]D=e[a]e,a=nil,nil d,a,X=241,99,102 e=i(D,p,a,X,d)D,a,X,d=nil,nil,nil,nil b[T]=e b,T,e=nil,nil,nil D=0 b=k[G]T=C[28]b[T]=D b,T,D=nil,nil,nil T,D=C[6],V b=k[G]b[T]=D b,T,D=nil,nil,nil D=C[44]T=p[D]D=nil D=C[31]b=T[D]T,D=nil,nil D=C[24]T=i(b,p,D)b,D=nil,nil D=C[8]b,X=T,C[49]a=p[X]X=nil X=C[31]e=a[X]a,X=nil,nil d,X=0,1 a=i(e,p,X,d)e,X,d=nil,nil,nil b[D]=a b,D,a=nil,nil,nil e=k[G]D,b=C[6],T b[D]=e b,D,e=nil,nil,nil X=B(9967)D=k[G]a=p[X]X=nil X=C[31]e=a[X]a,X=nil,nil X,O=.9,C[64]S=p[O]O=nil O=B(9925)RH=S[O]S,O=nil,nil S=B(10012)d=RH[S]RH,S=nil,nil h=C[64]O=p[h]h=nil h=B(9950)S=O[h]O,h=nil,nil O=B(9992)RH=S[O]S,O=nil,nil S,O=-1,4169419>=11011020 a=i(e,p,X,d,RH,S,O)e,X,d,RH,S,O=nil,nil,nil,nil,nil,nil X,S=C[72],C[2]RH=p[S]S=nil S=C[11]d=RH[S]RH,S=nil,nil O,S=0,1 RH=i(d,p,S,O)d,S,O=nil,nil,nil e={[X]=RH}RH,X=nil,nil b=B(10003)b=U[b]b=i(b,p,U,D,a,e)D,a,e=nil,nil,nil D=Y()k[D]=b b=nil b=k[D]e=B(9880)e=b[e]e=i(e,p,b)e,b=nil,nil e=A(6429533,{D,G,Q,g},p)b=L(3023625,{Q},p)d,X=C[65],C[20]a={[X]=b,[d]=e}X,d=nil,nil x=v(a)a=nil c=nil else c=4263659 end end else if c>15886351.5 then if 15933853>c then g,l=C[61],B(10008)l=r[l]l=i(l,p,r,g)g=nil c=l and 11597708 or 15320107 elseif c<15968724 then c=t t=nil g=CH CH=nil c=14649178 else l=C[34]u=p[l]l=nil g,l=B(9975),C[41]l=u[l]l=i(l,p,u,g)u,g=nil,nil g=C[73]u=p[g]g=nil t=B(10000)CH=l[t]t=nil V=C[26]G=NH[V]E,j=B(9935),B(9962)V=nil b=C[38]BH=NH[b]V=B(9943)b=nil b=B(9959)T=k[N[3]]D=i(T,p)T=nil t={[E]=z,[j]=G,[V]=BH;[b]=D}E,G,j,BH,V,D,b=nil,nil,nil,nil,nil,nil,nil E={i(u,p,CH,l,t)}Q,g=E[2],E[1]E,u,CH,t=nil,nil,nil,nil CH=not g u,c=CH,CH and 13632926 or 8431588 CH=nil end else if 15737225>c then c=l and 7662254 or 7609225 l=nil elseif 15831500.5>c then u=k[N[6]]r=u==U u=nil NH=r r=nil c=11135237 else U=C[59]NH=p[U]U=nil r=C[42]U=p[r]r=nil r=C[59]p[r]=U r,U=nil,nil U=C[42]p[U]=NH U,NH=nil,nil NH=k[N[1]]U=i(NH,p)NH,U=nil,nil c=4263659 end end end end end else if c>11072299.5 then if c<11585619 then if c<11347091.5 then if 11188446.5>c then if c<11079961.5 then V=C[54]G=p[V]V=nil V=C[52]j=G[V]G,V=nil,nil t=j j=nil c=12117564 elseif 11107792>c then r=C[38]U=k[N[1]]NH=U[r]U,r=nil,nil x=v(NH)NH=nil c=nil else k[N[5]]=NH NH=nil U=nil U=nil c=7824926 end else if c<11249072 then c=MH MH=nil n=K K=nil c=12689817 elseif c<11264687 then c=u and 1639523 or 15975974 u=nil else U=C[40]NH=k[N[1]]U=NH[U]U=i(U,p,NH)U,NH=nil,nil c=10160393 end end else if 11530074>c then if 11423212>c then b=10985579>10486117 c=b and 563222 or 11065023 b=nil elseif c<11471167 then NH=2666901<4339321 k[N[1]]=NH NH=nil x=v()c=nil else CH,Q=B(9938),B(9984)Q=l[Q]Q=i(Q,p,l,CH)CH=nil g=Q Q=nil c=13704104 end else if 11547049.5>c then x=v()c=nil elseif 11562344>c then U=C[46]NH=p[U]U=nil l=C[21]r=k[N[4]]z=p[l]l=nil t=C[73]CH=p[t]t=nil E=P(10613407,{},p)t=v(i(CH,p,E))CH,E=nil,nil Q={m(t)}t=nil CH=2 g=Q[CH]Q,CH=nil,nil l=i(z,p,g)z,g=nil,nil z=C[69]u=i(r,p,l,z)r,l,z=nil,nil,nil r=v(i(u,p))u=nil U=i(NH,p,m(r))NH,r=nil,nil r=k[N[5]]NH,c=r,r and 15796530 or 11135237 r=nil else Q,l,E=c,c,C[27]t=p[E]E=nil G=C[33]j=U[G]G=nil E=i(t,p,j)t,j=nil,nil t=C[54]CH=E==t t,E=nil,nil g,c=CH,CH and 8709387 or 12846679 CH=nil end end end else if c>12356136.5 then if c>12856906 then if c<12874061.5 then T=C[71]b=G==T T=nil V=b b=nil c=2541026 elseif 12893060>c then x=v()c=nil else c=E and 178890 or 4847431 E=nil end else if c<12615590 then c=g g=nil NH=l l=nil c=6789728 elseif c<12768248 then k[r]=n n=nil c=548075 else c=Q Q=nil c,z=g and 6964950 or 8366805,g g=nil end end else if c>12116472.5 then if c<12130689.5 then c=E E=nil c,CH=t and 3543699 or 13782604,t t=nil elseif c<12157362.5 then u,l=c,B(9994)z=U[l]l=nil c,r=z and 8692884 or 11573530,z z=nil else Q=C[12]g=p[Q]Q=nil Q=C[17]l=g[Q]g,Q=nil,nil Q,t,CH=254,202,202 g=i(l,p,Q,CH,t)l,Q,CH,t=nil,nil,nil,nil z=g g=nil c=3351186 end else if c<11723819 then g=C[40]g=l[g]g=i(g,p,l)g=nil c=15320107 elseif c<11982655.5 then K=k[r]n,c=K,K and 9074137 or 633513 K=nil else x=v(u)c=nil end end end end else if 9925083>c then if c<8996706.5 then if 8733980.5>c then if c<8701135.5 then c=u u=nil NH=r r=nil c=6998560 elseif c<8720298 then E=C[33]t=U[E]E=nil E=C[66]CH=t[E]t,E=nil,nil g=CH CH=nil c=12846679 else c=t and 14463697 or 421619 t=nil end else if 8775808.5>c then g,U=not l,z+U r=u>=U r=g and r g=u<=U g=l and g r=g or r g=nil g=14701264 c=r and g g,r=nil,nil r=16624779 c=c or r r=nil elseif 8897272.5>c then U=C[39]NH=p[U]U=nil U=i(NH,p)NH=nil u=C[27]r=p[u]u=nil l=C[68]z=U[l]l=nil u=i(r,p,z)r,z=nil,nil r=C[43]NH=u==r r,u=nil,nil c=NH and 5153090 or 14575587 NH=nil else u,c=NH,15151913 end end else if c<9118887 then if 9043935>c then g=nil g=nil c=6256458 elseif 9079458.5>c then MH=1 K=S[MH]MH=nil n=K K=nil c=633513 else u=C[73]U=p[u]u=nil l=H(13700627,{},p)g={i(U,p,l)}u,z=g[1],g[2]g,U,l=nil,nil,nil U,c=u,u and 793460 or 9903451 end else if c<9428607.5 then c=5046761 elseif 9803836>c then r=k[N[2]]u=k[N[3]]U=r==u u,r=nil,nil NH=U U=nil c=1779418 else c=U and 10962500 or 14452935 U=nil end end end else if c<10632997.5 then if c<10195019 then if 9981507.5>c then NH={}U=1 r=U U=nil U=k[N[9]]u=U U=nil U=1 z=U U=nil U=0 r=q(r)or R(C[29])u=q(u)or R(C[3])z=q(z)or R(C[35])l=z<U U=nil U=r-z r=nil c=8736752 elseif 10088346.5>c then l=not r c=l and 2525304 or 6256458 l=nil else c=nil x=v()end else if c<10347421 then r=nil r=nil u=nil u=nil z=nil z=nil c=14575587 elseif 10539302>c then U=C[22]NH=p[U]U=nil r=B(9942)U=i(NH,p,r)NH,U,r=nil,nil,nil c=nil x=v()else u,U,z=B(9872),2737327,1226180 r=u^z z,u=nil,nil NH=U-r r,U=nil,nil r=B(9973)U=r/NH r=nil x=v(U)U=nil c=nil end end else if c>10895458.5 then if c<10998784 then l=C[21]U=p[l]l=nil l=i(U,p,z)U=nil U,g=C[1],C[36]U=l[U]U=i(U,p,l,g)l,g=nil,nil Q=8 g=#U l=g>=Q Q,g=nil,nil c=l and 660134 or 4352983 l=nil elseif 11050045.5>c then W=2 I=S[W]W=nil W=k[h]w=I==W W,I=nil,nil K=w w=nil c=11241656 else c=nil x=v()end else if 10694520>c then U=k[N[1]]r=C[6]NH=U[r]U,r=nil,nil c=NH and 11272886 or 10160393 NH=nil elseif c<10782434.5 then c=nil x=v(u)else E,t,CH=8361493~=15096296,1,B(9977)CH=u[CH]CH=i(CH,p,u,z,t,E)t,E=nil,nil Q=not CH CH=nil l=Q Q=nil c=1985527 end end end end end end end end c=#y return m(x)end,function(B,C,M)local R=W(C)local N=function(...)return l(B,v(...),C,R,c and c(1)or M)end if w then w(N,M)end return N end,function(B,M,R)local N=W(M)local q=function(q,y,p,G)return l(B,{q;y;p,G;[C[25]]=4},M,N,c and c(1)or R)end if w then w(q,R)end return q end,{},function(B,M,R)local N=W(M)local q=function()return l(B,{[C[25]]=0},M,N,c and c(1)or R)end if w then w(q,R)end return q end return(X(8138700,{},G))(m(N))end)(getfenv,getmetatable,error,{[C[25]]=select(C[23],...);...},tonumber,setmetatable,unpack or table[C[52]],getfenv and getfenv()or _ENV,select,newproxy,setfenv)end)(...)
+-- @section:Config
+local TELEMETRY_LOAD_URL = "https://steamy.xeismonium.my.id/v1/auth"
+
+local GAMES = {
+    -- Drill to Earth's Core
+    [9796898051] = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/Drill.lua",
+    -- Voxel Wars
+    [10773416193] = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/VoxelWar.lua",
+    -- Zombie Castle Defense
+    [10774948213] = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/ZombieCastleDefense.lua",
+    -- Blair
+    [2239430935] = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/blair.lua",
+}
+
+-- @section:Helpers
+-- @fn:getHttpRequestFunc
+local function getHttpRequestFunc()
+    local env = getfenv()
+    local req = env.request
+        or env.http_request
+        or (type(env.http) == "table" and env.http.request)
+        or (type(env.syn) == "table" and env.syn.request)
+        or (type(env.fluxus) == "table" and env.fluxus.request)
+    return type(req) == "function" and req or nil
+end
+
+-- @fn:getExecutorName
+local function getExecutorName()
+    local env = getfenv()
+    if type(env.identifyexecutor) == "function" then
+        local ok, name, ver = pcall(env.identifyexecutor)
+        if ok and type(name) == "string" and name ~= "" then
+            if type(ver) == "string" and ver ~= "" and not name:find(ver, 1, true) then
+                return name .. " " .. ver
+            end
+            return name
+        end
+    end
+    if type(env.getexecutorname) == "function" then
+        local ok, name = pcall(env.getexecutorname)
+        if ok and type(name) == "string" and name ~= "" then
+            return name
+        end
+    end
+    return "Unknown"
+end
+
+-- @fn:getClientHwid
+local function getClientHwid(lp)
+    local env = getfenv()
+    if type(env.gethwid) == "function" then
+        local ok, id = pcall(env.gethwid)
+        if ok and id and tostring(id) ~= "" then
+            local trimmed = tostring(id):match("^%s*(.-)%s*$")
+            if #trimmed >= 8 then
+                return trimmed
+            end
+        end
+    end
+
+    local okClient, clientId = pcall(function()
+        return game:GetService("RbxAnalyticsService"):GetClientId()
+    end)
+    if okClient and clientId and tostring(clientId) ~= "" then
+        local trimmed = tostring(clientId):match("^%s*(.-)%s*$")
+        if #trimmed >= 8 then
+            return trimmed
+        end
+    end
+
+    return "STEAMY-USER-" .. tostring(lp and lp.UserId or 0)
+end
+
+-- @section:Telemetry
+-- @fn:sendLoadTelemetry
+local function sendLoadTelemetry()
+    local httpReq = getHttpRequestFunc()
+    if not httpReq then return end
+
+    local Players = game:GetService("Players")
+    local lp = Players.LocalPlayer or Players.PlayerAdded:Wait()
+    if not lp then return end
+
+    local hwid = getClientHwid(lp)
+    if type(hwid) ~= "string" or #hwid < 8 then return end
+
+    local HttpService = game:GetService("HttpService")
+    local okEncode, body = pcall(HttpService.JSONEncode, HttpService, {
+        hwid = hwid,
+        robloxId = lp.UserId,
+        robloxName = lp.Name,
+        executor = getExecutorName(),
+    })
+    if not okEncode or type(body) ~= "string" then return end
+
+    pcall(httpReq, {
+        Url = TELEMETRY_LOAD_URL,
+        Method = "POST",
+        Headers = { ["Content-Type"] = "application/json" },
+        Body = body,
+    })
+end
+
+-- @section:LoadingUI
+-- @fn:createLoadingUI
+local function createLoadingUI()
+    local TweenService = game:GetService("TweenService")
+    local CoreGui = game:GetService("CoreGui")
+    local Players = game:GetService("Players")
+    local env = getfenv()
+
+    local parent = nil
+    if type(env.gethui) == "function" then
+        local ok, hui = pcall(env.gethui)
+        if ok and typeof(hui) == "Instance" then
+            parent = hui
+        end
+    end
+    if not parent then
+        local okCore = pcall(function() return CoreGui.Name end)
+        if okCore then
+            parent = CoreGui
+        end
+    end
+    if not parent then
+        local lp = Players.LocalPlayer
+        parent = lp and lp:FindFirstChildOfClass("PlayerGui")
+    end
+    if not parent then
+        return {
+            setStatus = function() end,
+            finish = function() end,
+        }
+    end
+
+    local old = parent:FindFirstChild("SteamyLoaderUI")
+    if old then
+        old:Destroy()
+    end
+
+    local gui = Instance.new("ScreenGui")
+    gui.Name = "SteamyLoaderUI"
+    gui.ResetOnSpawn = false
+    gui.IgnoreGuiInset = true
+    gui.DisplayOrder = 999
+    gui.Parent = parent
+
+    local card = Instance.new("Frame")
+    card.Size = UDim2.fromOffset(260, 70)
+    card.Position = UDim2.new(0.5, 0, 0.5, 0)
+    card.AnchorPoint = Vector2.new(0.5, 0.5)
+    card.BackgroundColor3 = Color3.fromRGB(20, 20, 26)
+    card.BorderSizePixel = 0
+    card.Parent = gui
+
+    local corner = Instance.new("UICorner")
+    corner.CornerRadius = UDim.new(0, 8)
+    corner.Parent = card
+
+    local stroke = Instance.new("UIStroke")
+    stroke.Color = Color3.fromRGB(48, 48, 60)
+    stroke.Thickness = 1
+    stroke.Parent = card
+
+    local title = Instance.new("TextLabel")
+    title.Size = UDim2.new(1, -24, 0, 18)
+    title.Position = UDim2.fromOffset(12, 10)
+    title.BackgroundTransparency = 1
+    title.Font = Enum.Font.GothamBold
+    title.Text = "STEAMY HUB"
+    title.TextColor3 = Color3.fromRGB(240, 240, 245)
+    title.TextSize = 13
+    title.TextXAlignment = Enum.TextXAlignment.Left
+    title.Parent = card
+
+    local statusLabel = Instance.new("TextLabel")
+    statusLabel.Size = UDim2.new(1, -24, 0, 16)
+    statusLabel.Position = UDim2.fromOffset(12, 29)
+    statusLabel.BackgroundTransparency = 1
+    statusLabel.Font = Enum.Font.Gotham
+    statusLabel.Text = "Downloading script..."
+    statusLabel.TextColor3 = Color3.fromRGB(165, 165, 180)
+    statusLabel.TextSize = 11
+    statusLabel.TextXAlignment = Enum.TextXAlignment.Left
+    statusLabel.Parent = card
+
+    local track = Instance.new("Frame")
+    track.Size = UDim2.new(1, -24, 0, 4)
+    track.Position = UDim2.fromOffset(12, 54)
+    track.BackgroundColor3 = Color3.fromRGB(36, 36, 46)
+    track.BorderSizePixel = 0
+    track.ClipsDescendants = true
+    track.Parent = card
+
+    local trackCorner = Instance.new("UICorner")
+    trackCorner.CornerRadius = UDim.new(1, 0)
+    trackCorner.Parent = track
+
+    local fill = Instance.new("Frame")
+    fill.Size = UDim2.fromScale(0.35, 1)
+    fill.Position = UDim2.fromScale(-0.35, 0)
+    fill.BackgroundColor3 = Color3.fromRGB(99, 102, 241)
+    fill.BorderSizePixel = 0
+    fill.Parent = track
+
+    local fillCorner = Instance.new("UICorner")
+    fillCorner.CornerRadius = UDim.new(1, 0)
+    fillCorner.Parent = fill
+
+    local slideTween = TweenService:Create(
+        fill,
+        TweenInfo.new(0.9, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut, -1, false),
+        { Position = UDim2.fromScale(1, 0) }
+    )
+    slideTween:Play()
+
+    local function setStatus(text)
+        statusLabel.Text = text
+        task.wait()
+    end
+
+    local function finish(ok, text)
+        slideTween:Cancel()
+        fill.Position = UDim2.fromScale(0, 0)
+        fill.Size = UDim2.fromScale(1, 1)
+        fill.BackgroundColor3 = ok and Color3.fromRGB(34, 197, 94) or Color3.fromRGB(239, 68, 68)
+        statusLabel.TextColor3 = ok and Color3.fromRGB(187, 247, 208) or Color3.fromRGB(254, 202, 202)
+        statusLabel.Text = text
+        task.delay(ok and 1.0 or 2.5, function()
+            if gui.Parent then
+                gui:Destroy()
+            end
+        end)
+    end
+
+    return {
+        setStatus = setStatus,
+        finish = finish,
+    }
+end
+
+-- @section:Loader
+local scriptUrl = GAMES[game.GameId]
+if type(scriptUrl) ~= "string" or scriptUrl == "" then
+    return
+end
+
+task.spawn(sendLoadTelemetry)
+
+local ui = createLoadingUI()
+task.wait()
+
+local ok, content = pcall(game.HttpGet, game, scriptUrl)
+if not ok or type(content) ~= "string" or content == "" then
+    ui.finish(false, "Download failed")
+    return
+end
+
+ui.setStatus("Compiling script...")
+local fn = loadstring(content)
+if type(fn) ~= "function" then
+    ui.finish(false, "Compile failed")
+    return
+end
+
+ui.finish(true, "Loaded!")
+fn()
