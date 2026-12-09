@@ -5,29 +5,31 @@ local TELEMETRY_ERROR_URL = "https://steamy.xeismonium.my.id/v1/telemetry/error"
 local GAMES = {
     [9796898051] = {
         name = "Drill to Earth's Core",
-        url = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/Drill.lua",
-        mirror = "https://steamy.xeismonium.my.id/v1/scripts/Drill.lua",
+        url = "https://steamy.xeismonium.my.id/v1/scripts/Drill.lua",
+        mirror = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/Drill.lua",
     },
     [10773416193] = {
         name = "Voxel Wars",
-        url = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/VoxelWar.lua",
-        mirror = "https://steamy.xeismonium.my.id/v1/scripts/VoxelWar.lua",
+        url = "https://steamy.xeismonium.my.id/v1/scripts/VoxelWar.lua",
+        mirror = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/VoxelWar.lua",
     },
     [10774948213] = {
         name = "Zombie Castle Defense",
-        url = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/ZombieCastleDefense.lua",
-        mirror = "https://steamy.xeismonium.my.id/v1/scripts/ZombieCastleDefense.lua",
+        url = "https://steamy.xeismonium.my.id/v1/scripts/ZombieCastleDefense.lua",
+        mirror = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/ZombieCastleDefense.lua",
     },
     [2239430935] = {
         name = "Blair",
-        url = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/blair.lua",
-        mirror = "https://steamy.xeismonium.my.id/v1/scripts/blair.lua",
+        url = "https://steamy.xeismonium.my.id/v1/scripts/blair.lua",
+        mirror = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/blair.lua",
     },
 }
 
 local Players = game:GetService("Players")
 local HttpService = game:GetService("HttpService")
 local RbxAnalyticsService = game:GetService("RbxAnalyticsService")
+local TweenService = game:GetService("TweenService")
+local CoreGui = game:GetService("CoreGui")
 
 -- @section:Helpers
 -- @fn:getHttpRequestFunc
@@ -158,6 +160,158 @@ local function sendErrorTelemetry(scriptName, source, message, stack)
     end)
 end
 
+-- @section:LoadingUI
+-- @fn:createLoadingUI
+local function createLoadingUI()
+    local gui = Instance.new("ScreenGui")
+    gui.Name = "SteamyLoaderUI"
+    gui.ResetOnSpawn = false
+    gui.IgnoreGuiInset = true
+    gui.DisplayOrder = 999
+
+    local parented = false
+    local function tryParent(target)
+        if parented or typeof(target) ~= "Instance" then return end
+        local okFind, old = pcall(function() return target:FindFirstChild("SteamyLoaderUI") end)
+        if okFind and old then
+            pcall(function() old:Destroy() end)
+        end
+        local okSet = pcall(function()
+            gui.Parent = target
+        end)
+        if okSet and gui.Parent == target then
+            parented = true
+        end
+    end
+
+    -- selene: allow(undefined_variable)
+    if type(gethui) == "function" then
+        -- selene: allow(undefined_variable)
+        local okHui, hui = pcall(gethui)
+        if okHui and typeof(hui) == "Instance" then
+            tryParent(hui)
+        end
+    end
+
+    if not parented then
+        tryParent(CoreGui)
+    end
+
+    if not parented then
+        local lp = Players.LocalPlayer
+        if not lp then
+            local waitStart = os.clock()
+            while not Players.LocalPlayer and (os.clock() - waitStart) < 5 do
+                task.wait(0.05)
+            end
+            lp = Players.LocalPlayer
+        end
+        local pg = lp and (lp:FindFirstChildOfClass("PlayerGui") or lp:WaitForChild("PlayerGui", 5))
+        tryParent(pg)
+    end
+
+    if not parented then
+        pcall(function() gui:Destroy() end)
+        return {
+            setStatus = function() end,
+            finish = function() end,
+        }
+    end
+
+    local card = Instance.new("Frame")
+    card.Size = UDim2.fromOffset(260, 70)
+    card.Position = UDim2.new(0.5, 0, 0.5, 0)
+    card.AnchorPoint = Vector2.new(0.5, 0.5)
+    card.BackgroundColor3 = Color3.fromRGB(20, 20, 26)
+    card.BorderSizePixel = 0
+    card.Parent = gui
+
+    local corner = Instance.new("UICorner")
+    corner.CornerRadius = UDim.new(0, 8)
+    corner.Parent = card
+
+    local stroke = Instance.new("UIStroke")
+    stroke.Color = Color3.fromRGB(48, 48, 60)
+    stroke.Thickness = 1
+    stroke.Parent = card
+
+    local title = Instance.new("TextLabel")
+    title.Size = UDim2.new(1, -24, 0, 18)
+    title.Position = UDim2.fromOffset(12, 10)
+    title.BackgroundTransparency = 1
+    title.Font = Enum.Font.GothamBold
+    title.Text = "STEAMY HUB"
+    title.TextColor3 = Color3.fromRGB(240, 240, 245)
+    title.TextSize = 13
+    title.TextXAlignment = Enum.TextXAlignment.Left
+    title.Parent = card
+
+    local statusLabel = Instance.new("TextLabel")
+    statusLabel.Size = UDim2.new(1, -24, 0, 16)
+    statusLabel.Position = UDim2.fromOffset(12, 29)
+    statusLabel.BackgroundTransparency = 1
+    statusLabel.Font = Enum.Font.Gotham
+    statusLabel.Text = "Downloading script..."
+    statusLabel.TextColor3 = Color3.fromRGB(165, 165, 180)
+    statusLabel.TextSize = 11
+    statusLabel.TextXAlignment = Enum.TextXAlignment.Left
+    statusLabel.Parent = card
+
+    local track = Instance.new("Frame")
+    track.Size = UDim2.new(1, -24, 0, 4)
+    track.Position = UDim2.fromOffset(12, 54)
+    track.BackgroundColor3 = Color3.fromRGB(36, 36, 46)
+    track.BorderSizePixel = 0
+    track.ClipsDescendants = true
+    track.Parent = card
+
+    local trackCorner = Instance.new("UICorner")
+    trackCorner.CornerRadius = UDim.new(1, 0)
+    trackCorner.Parent = track
+
+    local fill = Instance.new("Frame")
+    fill.Size = UDim2.fromScale(0.35, 1)
+    fill.Position = UDim2.fromScale(-0.35, 0)
+    fill.BackgroundColor3 = Color3.fromRGB(99, 102, 241)
+    fill.BorderSizePixel = 0
+    fill.Parent = track
+
+    local fillCorner = Instance.new("UICorner")
+    fillCorner.CornerRadius = UDim.new(1, 0)
+    fillCorner.Parent = fill
+
+    local slideTween = TweenService:Create(
+        fill,
+        TweenInfo.new(0.9, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut, -1, false),
+        { Position = UDim2.fromScale(1, 0) }
+    )
+    slideTween:Play()
+
+    local function setStatus(text)
+        statusLabel.Text = text
+        task.wait()
+    end
+
+    local function finish(ok, text)
+        slideTween:Cancel()
+        fill.Position = UDim2.fromScale(0, 0)
+        fill.Size = UDim2.fromScale(1, 1)
+        fill.BackgroundColor3 = ok and Color3.fromRGB(34, 197, 94) or Color3.fromRGB(239, 68, 68)
+        statusLabel.TextColor3 = ok and Color3.fromRGB(187, 247, 208) or Color3.fromRGB(254, 202, 202)
+        statusLabel.Text = text
+        task.delay(ok and 1.0 or 2.5, function()
+            if gui.Parent then
+                gui:Destroy()
+            end
+        end)
+    end
+
+    return {
+        setStatus = setStatus,
+        finish = finish,
+    }
+end
+
 -- @section:Loader
 if not game:IsLoaded() then
     game.Loaded:Wait()
@@ -179,6 +333,12 @@ local gameEntry = GAMES[game.GameId]
 if not gameEntry then
     return
 end
+
+local okUi, uiRes = pcall(createLoadingUI)
+local ui = (okUi and type(uiRes) == "table") and uiRes or {
+    setStatus = function() end,
+    finish = function() end,
+}
 
 local function fetchScript(url)
     local okGet, resGet = pcall(function()
@@ -203,6 +363,7 @@ end
 
 local content, downloadErr = fetchScript(gameEntry.url)
 if not content and gameEntry.mirror then
+    ui.setStatus("Trying mirror...")
     local mirrorContent, mirrorErr = fetchScript(gameEntry.mirror)
     if mirrorContent then
         content = mirrorContent
@@ -213,17 +374,22 @@ if not content and gameEntry.mirror then
 end
 
 if not content then
+    ui.finish(false, "Download failed")
     sendErrorTelemetry(gameEntry.name, "Loader (Download)", "Download failed: " .. tostring(downloadErr), "url=" .. gameEntry.url)
     return
 end
 
 task.spawn(sendLoadTelemetry)
 
+ui.setStatus("Compiling script...")
 local fn, compileErr = loadstring(content)
 if type(fn) ~= "function" then
+    ui.finish(false, "Compile failed")
     sendErrorTelemetry(gameEntry.name, "Loader (Compile)", "Compile failed: " .. tostring(compileErr or "unknown"), "bytes=" .. tostring(#content) .. " url=" .. gameEntry.url)
     return
 end
+
+ui.finish(true, "Loaded!")
 
 local okRun, runErr = pcall(fn)
 if not okRun then
