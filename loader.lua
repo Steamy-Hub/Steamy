@@ -32,6 +32,15 @@ local TweenService = game:GetService("TweenService")
 local CoreGui = game:GetService("CoreGui")
 
 -- @section:Helpers
+-- @fn:elevateThread
+local function elevateThread()
+    -- selene: allow(undefined_variable)
+    local fn = setthreadidentity or setidentity or setthreadcontext
+    if type(fn) == "function" then
+        pcall(fn, 8)
+    end
+end
+
 -- @fn:getHttpRequestFunc
 local function getHttpRequestFunc()
     -- selene: allow(undefined_variable)
@@ -334,6 +343,7 @@ if not gameEntry then
     return
 end
 
+elevateThread()
 local okUi, uiRes = pcall(createLoadingUI)
 local ui = (okUi and type(uiRes) == "table") and uiRes or {
     setStatus = function() end,
@@ -390,6 +400,7 @@ if type(fn) ~= "function" then
 end
 
 ui.finish(true, "Loaded!")
+elevateThread()
 
 local okRun, runErr = pcall(fn)
 if not okRun then
