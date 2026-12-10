@@ -1,5 +1,5 @@
 -- @section:Config
-local LOADER_VERSION = "v1.0.0" -- bump on every loader release
+local LOADER_VERSION = "v1.1.0" -- bump on every loader release
 local TELEMETRY_LOAD_URL = "https://steamy.xeismonium.my.id/v1/auth"
 local TELEMETRY_ERROR_URL = "https://steamy.xeismonium.my.id/v1/telemetry/error"
 
@@ -23,6 +23,11 @@ local GAMES = {
         name = "Blair",
         url = "https://steamy.xeismonium.my.id/v1/scripts/blair.lua",
         mirror = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/blair.lua",
+    },
+    [10774764208] = {
+        name = "Anime Pixel Legends",
+        url = "https://steamy.xeismonium.my.id/v1/scripts/AnimePixelLegends.lua",
+        mirror = "https://raw.githubusercontent.com/Steamy-Hub/Steamy/refs/heads/main/AnimePixelLegends.lua",
     },
 }
 
