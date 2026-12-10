@@ -1,4 +1,5 @@
 -- @section:Config
+local LOADER_VERSION = "v1.0.0" -- bump on every loader release
 local TELEMETRY_LOAD_URL = "https://steamy.xeismonium.my.id/v1/auth"
 local TELEMETRY_ERROR_URL = "https://steamy.xeismonium.my.id/v1/telemetry/error"
 
@@ -121,6 +122,7 @@ local function sendLoadTelemetry()
             robloxId = lp.UserId,
             robloxName = lp.Name,
             executor = getExecutorName(),
+            loaderVersion = LOADER_VERSION,
         })
     end)
     if not okEncode or type(body) ~= "string" then return end
@@ -156,6 +158,9 @@ local function sendErrorTelemetry(scriptName, source, message, stack)
                 executor = getExecutorName(),
                 placeId = game.PlaceId,
                 jobId = tostring(game.JobId or ""),
+                loaderVersion = LOADER_VERSION,
+                -- set by the game script on its first line; nil if it never ran
+                scriptVersion = _G.SteamyScriptVersion,
             })
         end)
         if not okEncode or type(body) ~= "string" then return end
@@ -322,6 +327,8 @@ local function createLoadingUI()
 end
 
 -- @section:Loader
+_G.SteamyScriptVersion = nil -- never report a version left over from an earlier run
+
 if not game:IsLoaded() then
     game.Loaded:Wait()
 end
